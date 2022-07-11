@@ -1,7 +1,7 @@
 <div align="center">
 <br>
 <img alt="J.HRAS" src="https://github.com/juanrodace/J.HRAS/blob/main/.icons/0_HRAS.png" width="250px">
-<br><b><h1>Modelación hidráulica con HEC-RAS</h1></b><br></div>
+<br><b><h1>Modelación hidráulica a superficie libre con HEC-RAS</h1></b><br></div>
 
 La modelación hidráulica consiste en del desarrollo de un modelo que pretende reproducir determinados fenómenos, estados o procesos relacionados con el flujo del agua. Los resultados obtenidos tras los análisis realizados con estos modelos se emplean en el ámbito de la ingeniería civil para tratar diferentes aspectos, como pueden ser los relacionados con la transporte y distribución del agua, intervención de cauces, desarrollo de estructuras o vías, hidráulica fluvial entre otros. Este tipo de estudios se han llevado a cabo a lo largo de la ingeniería en un principio con modelos matemáticos manuales, ahora se han venido desarrollando y mejorando diferentes herramientas computacionales que simulan el comportamiento de dichas corrientes para disminuir el tiempo de ejecución de estas labores y también para mejorar la calidad de los cálculos y así tomar mejores decisiones. HEC-RAS es quizás una de las herramientas más aprobadas y utilizadas desde el punto de vista práctico, ya que además de contar con modelos 1D/2D, tiene la ventaja de ser un software de libre acceso, volviéndolo muy accesible por los diferentes usuarios a través de todo el mundo.
 
