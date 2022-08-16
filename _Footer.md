@@ -1,0 +1,9 @@
+**Licencia, cláusulas y condiciones de uso:** J.HRAS es de uso libre para fines académicos, conoce nuestra [licencia, cláusulas, condiciones de uso](https://github.com/juanrodace/J.HRAS/wiki/License) y como referenciar los contenidos publicados en este repositorio.
+
+**wiki & listado de actividades disponibles:** encuentra el índice de todas las actividades, scripts, herramientas, cláusulas, condiciones de uso y como colaborar con J.HRAS, en la sección [wiki](https://github.com/juanrodace/J.HRAS/wiki) de este repositorio.
+
+**Clonación:** para compatibilidad completa de las rutas utilizadas en los scripts y herramientas de J.HRAS, en Microsoft Windows clonar y/o descomprimir en D:\J.HRAS. Enlace para clonación https://github.com/juanrodace/J.HRAS.git.
+
+**Ayuda y soporte:** a través de la pestaña [Discussions](https://github.com/juanrodace/J.HRAS/discussions) localizada en la parte superior de esta ventana, podrás encontrar y participar en los [anuncios o noticias](https://github.com/juanrodace/J.HRAS/discussions/categories/announcements) publicados, enviarnos tus [ideas](https://github.com/juanrodace/J.HRAS/discussions/categories/ideas) para actividades complementarias, participar en preguntas, respuestas y consultas específicas [Q&A](https://github.com/juanrodace/J.HRAS/discussions/categories/q-a) y realizar [publicaciones o consultas generales](https://github.com/juanrodace/J.HRAS/discussions/categories/general).
+
+¡Encontraste útil este microcontenido!, apoya su difusión marcando este repositorio con una ⭐ o síguenos dando clic en el botón Follow de [juanrodace](https://github.com/juanrodace) en GitHub.
