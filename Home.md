@@ -42,42 +42,46 @@ El curso virtual tendrá un enfoque teórico-práctico. La parte teórica compre
 
 |Microconteido| Detalle|
 |---------------------------|-------------------|
-| [1.2. Conceptos básicos de flujo a superficie libre.](https://github.com/juanrodace/J.HRAS/blob/main/Section01/FundamentalConcepts) |Explicación general de conceptos requeridos para entender el flujo a superficie libre, en condición permanente y no permanente. • Distribución de velocidades y elementos geométricos de la sección de un canal. • Ecuaciones fundamentales en flujo a superficie libre. • Energía y fuerza específicas. • Profundidad crítica y flujo uniforme. • Flujo gradualmente variado. • Flujo no permanente en canales.|
-| 1.3. Estudio hidráulico y modelación.| En esta clase se presentan los conceptos básicos requeridos para realizar los estudios requeridos asociados a la intervención de un cuerpo de agua superficial para atender un problema o necesidad de manejo, intervención, evaluación, aprovechamiento o similares. Este tipo de intervenciones requieren una serie de procedimientos y estudios que por lo general deben ser aprobados por las autoridades ambientales competentes. Se tratarán temas relacionados con análisis de frecuencias de caudales, obtención de caudales, análisis de batimetrías, modelamiento hidráulico para flujos estacionarios y no estacionarios, transporte de sedimentos, definición de planicies de inundación y análisis de obras hidráulicas típicas.| 
-| 1.4. Condiciones de frontera y calibración de un modelo.|En esta sección se presentan los conceptos relacionados a la definición de condiciones de frontera para la modelación hidráulica, así como los conceptos de calibración de un modelo que competen la determinación de características físicas y operacionales de un sistema existente, que ingresados como datos al modelo computacional permitan obtener resultados realistas.|
-| 1.5. ¿Qué es HEC-RAS y para qué sirve?| En esta clase se presentan las generalidades del software de modelización hidráulica desarrollado por el Hydrologic Engineering Center del US Army Corps of Engineers, el cual es uno de los programas de referencia dentro de su campo. Así mismo, sus características básicas, su uso generalizado y su constante proceso de actualización.|
+| [Conceptos básicos de flujo a superficie libre.](https://github.com/juanrodace/J.HRAS/blob/main/Section01/FundamentalConcepts) |Explicación general de conceptos requeridos para entender el flujo a superficie libre, en condición permanente y no permanente. • Distribución de velocidades y elementos geométricos de la sección de un canal. • Ecuaciones fundamentales en flujo a superficie libre. • Energía y fuerza específicas. • Profundidad crítica y flujo uniforme. • Flujo gradualmente variado. • Flujo no permanente en canales.|
+| [Flujo uniforme y variado.](https://github.com/juanrodace/J.HRAS/blob/main/Section01/VariedFlow) |En esta clase se revisan los conceptos generales del flujo uniforme, gradualmente variado y rápidamente variado en un sistema de flujo a superficie libre en condiciones permanentes.|
+| [Flujo no permanente](https://github.com/juanrodace/J.HRAS/blob/main/Section01/UnstadyFlow) |En esta clase se estudian los conceptos básicos y ecuaciones del flujo no permanente en sistemas hidráulicos a superficie libre.|
+| [Estudio hidráulico.](https://github.com/juanrodace/J.HRAS/blob/main/Section01/HydraulicSystems)| En esta clase se presentan los conceptos básicos requeridos para realizar los estudios requeridos asociados a la intervención de un cuerpo de agua superficial para atender un problema o necesidad de manejo, intervención, evaluación, aprovechamiento o similares. Este tipo de intervenciones requieren una serie de procedimientos y estudios que por lo general deben ser aprobados por las autoridades ambientales competentes. Se tratarán temas relacionados con análisis de frecuencias de caudales, obtención de caudales, análisis de batimetrías, modelamiento hidráulico para flujos estacionarios y no estacionarios, transporte de sedimentos, definición de planicies de inundación y análisis de obras hidráulicas típicas.| 
+| Modelación hidráulica. (https://github.com/juanrodace/J.HRAS/blob/main/Section01/HydraulicModeling)| En esta sección se presentan los conceptos relacionados a la definición de condiciones de frontera para la modelación hidráulica, así como los conceptos de calibración de un modelo que competen la determinación de características físicas y operacionales de un sistema existente, que ingresados como datos al modelo computacional permitan obtener resultados realistas.|
+| Estructuras hidráulico.(https://github.com/juanrodace/J.HRAS/blob/main/Section01/HydraulicStructures)| | 
+|[HEC-RAS. Generalidades, usos y estructura.](https://github.com/juanrodace/J.HRAS/blob/main/Section01/HECRAS)| En esta clase se presentan las generalidades del software de modelización hidráulica desarrollado por el Hydrologic Engineering Center, el cual es uno de los programas de referencia dentro de su campo. Así mismo, su obtención, descarga, instalación, características básicas, uso generalizado, actualización y estructura.|
 
 ### Sección 2. Modelación hidráulica básica
 
-|Microconteido| Detalle|
-|---------------------------|-------------------|
-|2.1. Cargue y   validación geométrica básica.|
-|2.2. Definición de   condiciones hidráulicas.|
-|2.3. Simulación en   régimen permanente 1D.|
-|2.4. Simulación en   régimen no permanente 1D.|
-|2.5. Cargue de   información topográfica.|
-|2.6. Visualización   de resultados.|
-|2.7. Errores y   avisos comunes.|
+|Microconteido| 
+|---------------------------|
+|Cargue y   validación geométrica básica.|
+|Cargue de   información topográfica.|
+|Modificación de la geoetría.|
+|Definición de   condiciones hidráulicas y de frontera.|
+|Simulación en   régimen permanente 1D.|
+|Simulación en   régimen no permanente 1D.|
+|Visualización   de resultados.|
+|Errores y   avisos comunes.|
 
 ### Sección 3. Modelación con opciones avanzadas
 
-|Microconteido| Detalle|
-|---------------------------|-------------------|
-|3.1. Definición de coeficiente Manning a partir de coberturas.|
-|3.2. Tramos con confluencias.|
-|3.3. Incorporación de estructuras hidráulicas.|
-|3.4. Uso de diques en la modelación.|
-|3.5. Cálculo de la socavación general y local.|
+|Microconteido|
+|---------------------------|
+|Definición de coeficiente Manning a partir de coberturas.|
+|Tramos con confluencias.|
+|Incorporación de estructuras hidráulicas.|
+|Uso de diques en la modelación.|
+|Cálculo de la socavación general y local.|
 
 
 ### Sección 4. Modelación de flujo bidimensional
 
-|Microconteido| Detalle|
-|---------------------------|-------------------|
-|4.1. Herramienta RAS Mapper.|
-|4.2. Procesamiento del MDT.|
-|4.3. Cargue de la geometría y definición de la malla.|
-|4.4. Condiciones hidráulicas iniciales y de frontera.|
-|4.5. Simulaciones de flujo bidimensional.|
-|4.6. Visualización y generación de mapas de inundación.|
-|4.7. Obras hidráulicas en modelaciones bidimensionales.|
+|Microconteido|
+|---------------------------|
+|Herramienta RAS Mapper.|
+|Procesamiento del MDT.|
+|Cargue de la geometría y definición de la malla.|
+|Condiciones hidráulicas iniciales y de frontera.|
+|Simulaciones de flujo bidimensional.|
+|Visualización y generación de mapas de inundación.|
+|Obras hidráulicas en modelaciones bidimensionales.|
