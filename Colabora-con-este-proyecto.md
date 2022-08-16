@@ -1,4 +1,4 @@
-Crea tu cuenta de usuario en GitHub y marca este repositorio como favorito con la opción ⭐ o síguenos dando clic en el botón Follow de [juanrodace](https://github.com/juanrodace) en GitHub, de esta forma podrás acceder y participar en las discusiones y en la [zona de reporte de fallos y soporte](https://github.com/rcfdtools/R.HRAS/issues).
+Crea tu cuenta de usuario en GitHub y marca este repositorio como favorito con la opción ⭐ o síguenos dando clic en el botón Follow de [juanrodace](https://github.com/juanrodace) en GitHub, de esta forma podrás acceder y participar en las discusiones y en la [zona de reporte de fallos y soporte](https://github.com/juanrodace/J.HRAS/issues).
 
 ### Foros de discusión
 
@@ -6,16 +6,16 @@ A través de la pestaña [Discussions](https://github.com/juanrodace/J.HRAS/disc
 
 ### Reportar un error o fallo
 
-Con tu cuenta de usuario y a través de la opción [Issues](https://github.comjuanrodace/J.HRAS/issues) localizada en la parte superior, reporte errores identificados en la formulación, en los valores de entrada de los casos de estudio utilizados como ejemplo, en la documentación y en general en cualquier elemento. Indique el nombre de la actividad y el link completo del repositorio (p.ej,: https://github.com/rcfdtools/R.LTWB/tree/main/Section02/Mosaic3D).
+Con tu cuenta de usuario y a través de la opción [Issues](https://github.comjuanrodace/J.HRAS/issues) localizada en la parte superior, reporte errores identificados en la formulación, en los valores de entrada de los casos de estudio utilizados como ejemplo, en la documentación y en general en cualquier elemento. Indique el nombre de la actividad y el link completo del repositorio (p.ej,: https://github.com/juanrodace/J.HRAS/tree/main/Section01/HECRAS).
 
 ### Referencias complementarias
 
-Con tu cuenta de usuario y a través de la opción [Issues](https://github.com/juanrodace/J.HRAS/issues) localizada en la parte superior, proponga y envíe referencias complementarias para una o varias actividades indicando sus enlaces y a cuál(es) elementos R.LTWB aplica.
+Con tu cuenta de usuario y a través de la opción [Issues](https://github.com/juanrodace/J.HRAS/issues) localizada en la parte superior, proponga y envíe referencias complementarias para una o varias actividades indicando sus enlaces y a cuál(es) elementos J.HRAS aplica.
 
 ### Proponer una actividad adicional
 
-- Activiad adicional: sí conoce alguna actividad complementaria que pueda ser usada dentro de R.LTWB, formule y envíe un script con un ejemplo funcional. Reportar a través de la opción [Issues](https://github.com/juanrodace/J.HRAS/issues) indicando la ruta del repositorio externo que incluye el ejemplo funcional (p. ej.: Google Drive, OneDrive, Wetransfer). Los créditos del nuevo método serán incluidos en este repositorio o dentro de la herramienta del proyecto una vez sean incorporados a J.HRAS. En Issues indique cómo quiere ser referenciado, por ejemplo, a través de su perfil en GitHub, su correo electrónico o su perfil en redes científicas.
+- Activiad adicional: sí conoce alguna actividad complementaria que pueda ser usada dentro de J.HRAS, formule y envíe un script con un ejemplo funcional. Reportar a través de la opción [Issues](https://github.com/juanrodace/J.HRAS/issues) indicando la ruta del repositorio externo que incluye el ejemplo funcional (p. ej.: Google Drive, OneDrive, Wetransfer). Los créditos del nuevo método serán incluidos en este repositorio o dentro de la herramienta del proyecto una vez sean incorporados a J.HRAS. En Issues indique cómo quiere ser referenciado, por ejemplo, a través de su perfil en GitHub, su correo electrónico o su perfil en redes científicas.
 - Optimización de scripts existentes: cuando se trate de la incorporación de métodos adicionales dentro de Scripts o código, se recomienda utilizar la opción Fork de GitHub, de esta forma podrá crear una copia y en una versión modificada realizar la programación del método adicional. Luego podrá solicitar la incorporación a la versión oficial a través de la opción Pull requests. (Ejemplo en https://www.youtube.com/watch?v=e3bjQX9jIBk)
 
 ### Comparte tus repositorios
-Colabora con este proyecto compartiendo y publicando tus propias herramientas y repositorios. Si dispones de un proyecto propio en GitHub o en otra plataforma de desarrollo colaborativo y está relacionada con el alcance de los temas de R.LTWB, envíanos desde [Issues](https://github.com/rcfdtools/R.LTWB/issues) el link de acceso. Una vez revisemos la funcionalidad y su aplicabilidad dentro del contexto de temas asociados a sistemas de información geográfica - SIG, podremos incluir un enlace directo en este proyecto para que otros estudiantes e investigadores puedan acceder a tús desarrollos.
+Colabora con este proyecto compartiendo y publicando tus propias herramientas y repositorios. Si dispones de un proyecto propio en GitHub o en otra plataforma de desarrollo colaborativo y está relacionada con el alcance de los temas de J.HRAS, envíanos desde [Issues](https://github.com/juanrodace/J.HRAS/issues) el link de acceso. Una vez revisemos la funcionalidad y su aplicabilidad dentro del contexto de temas asociados, podremos incluir un enlace directo en este proyecto para que otros estudiantes e investigadores puedan acceder a tús desarrollos.
