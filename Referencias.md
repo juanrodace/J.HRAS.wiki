@@ -1,9 +1,9 @@
 Esta carpeta contiene documentos, artículos y enlaces de referencia relacionados con el contenido general de este repositorio. Dentro de cada actividad pueden existir carpetas de referencias específicas.
 
 ### Hidrología
--[Hydro teaching resources](https://github.com/LaurelOak/hydro-teaching-resources)
--[Engineering Hydrology Notebooks](https://github.com/dankovacek/Engineering_Hydrology_Notebooks)
-- Python in Hydrology by Mr. Sat Kumar Tomer: [(GitHub) ](https://github.com/livingworld/Python-in-Hydrology)[(Google](https://code.google.com/archive/p/python-in-hydrology/downloads)
+- [Hydro teaching resources](https://github.com/LaurelOak/hydro-teaching-resources)
+- [Engineering Hydrology Notebooks](https://github.com/dankovacek/Engineering_Hydrology_Notebooks)
+- [Python in Hydrology by Mr. Sat Kumar Tomer:(GitHub)](https://github.com/livingworld/Python-in-Hydrology)[(Google](https://code.google.com/archive/p/python-in-hydrology/downloads)
 -[Open Source Python Packages in Hydrology](https://github.com/raoulcollenteur/Python-Hydrology-Tools)
 
 ### Hidráulica
