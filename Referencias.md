@@ -14,8 +14,11 @@ Esta carpeta contiene documentos, artículos y enlaces de referencia relacionado
 - Hydraulic modeling. Lyatkher, Victor; Proudovsky Alexander. Scrivener Publishing. 2016.
 - Hydraulic modeling. Concepts and practice. American Society of Civil Engineers, ASCE. 2000.
 - Flood Risk Assessment and Management. Chapter 9, Hydraulic Modelling. Schuman Andreas H. Springer. 2011.
+- [The hydraulic geometry of stream channels and some physiographic implications. USGS](https://pubs.usgs.gov/pp/0252/report.pdf)
+- [River hydraulics. USGS](https://pubs.usgs.gov/wsp/1369a/report.pdf)
 
 ### HEC-RAS
 - [HEC-RAS User’s Manual. US Army Corps of Engineers.](https://www.hec.usace.army.mil/confluence/rasdocs/rasum/latest)
 - [HEC-RAS 2D User’s Manual. US Army Corps of Engineers.](https://www.hec.usace.army.mil/confluence/rasdocs/r2dum/latest)
+- [HEC-RAS Mapper User's Manual](https://www.hec.usace.army.mil/confluence/rasdocs/rmum/latest)
 - [HEC-RAS Documentation. US Army Corps of Engineers.](https://www.hec.usace.army.mil/confluence/rasdocs)
